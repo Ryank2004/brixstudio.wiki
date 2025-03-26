@@ -10,7 +10,7 @@
 | **3. Hybride model (vaste verdeling + bonus)** | - Houdt rekening met teamgevoel én individuele prestaties              | - Complexer om goed te administreren                                    |
 |                                        | - Flexibel aan te passen per opdracht                                     | - Vereist extra afspraken en constante herwaardering                   |
 |                                        |                                                                           |                                                                         |
-| **4. 50/50 verdeling (gekozen optie)**  | - Eenvoudig, overzichtelijk en transparant                                | - Kan scheef voelen bij verschil in werklast of omzet per persoon      |
+| **4. 50/50 verdeling**  | - Eenvoudig, overzichtelijk en transparant                                | - Kan scheef voelen bij verschil in werklast of omzet per persoon      |
 |                                        | - Versterkt partnerschap en gezamenlijk belang                            | - Minder directe incentive om meer opdrachten binnen te halen          |
 |                                        | - Sluit goed aan bij gezamenlijke lange-termijn visie                     |                                                                         |
 |                                        |                                                                           |                                                                         |
