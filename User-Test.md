@@ -1,4 +1,4 @@
-# Gebruikerstest Plan – Brix Studio Website
+# Gebruikerstest Plan – Brix Studio Website (brixstudio.nl)
 
 ### Wat is het doel?
 
