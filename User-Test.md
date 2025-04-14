@@ -10,8 +10,8 @@ Ik wil checken of de site technisch goed werkt (dus geen bugs, alles laadt vlot)
 * Aantal deelnemers: 5 mensen
 * Hoe: Live of via video met scherm delen
 * Voor wie: Mensen tussen de 25 en 55 die op zoek zijn naar digitale diensten (zoals webdesign of branding)
-T
-## taken + Scenario's
+
+## Taken + Scenario's
 
 ### Taak 1: Vind onze projecten en bekijk er eentje
 
