@@ -66,6 +66,8 @@ Na de test:
 
 # Gebruikerstest Resultaten – Brix Studio Website (brixstudio.nl)
 
+De deelnemers zijn ondernemers/coaches bij de minor. Ook heb ik ondernemers in mijn familie benaderd. Dit zijn de resultaten:
+
 ## Deelnemers
 
 1. Man, 32 jaar  
