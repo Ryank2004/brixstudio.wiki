@@ -60,3 +60,77 @@ Na de test:
 * Schrijf ik de 3 dingen op die het vaakst misgingen
 * Bedenk ik verbeterpunten, zowel technisch als qua gebruik
 * Zo kan ik de Brix Studio site nog beter maken en zorgen dat mensen makkelijk vinden wat ze zoeken én contact opnemen.
+
+
+
+
+# Gebruikerstest Resultaten – Brix Studio Website (brixstudio.nl)
+
+## Deelnemers
+
+1. Man, 32 jaar  
+2. Vrouw, 45 jaar  
+3. Man, 29 jaar  
+4. Vrouw, 38 jaar  
+5. Man, 52 jaar
+
+## Resultaten per persoon
+
+### 1. Man, 32 jaar  
+- **Taak 1 afgerond:** Ja  
+- **Taak 2 afgerond:** Ja  
+- **Technische issues:** Hapering op mobiel bij scrollen door de kaarten  
+- **Navigatiecijfer:** 4  
+- **Opmerkingen:** Vond de animaties soepel, maar zag dat de projecten op de homepage niet direct als klikbare projecten herkend werden.
+
+### 2. Vrouw, 45 jaar  
+- **Taak 1 afgerond:** Ja  
+- **Taak 2 afgerond:** Ja  
+- **Technische issues:** Hapering op mobiel bij scrollen door de kaarten  
+- **Navigatiecijfer:** 3  
+- **Opmerkingen:** Moest even zoeken naar de projecten, die waren niet meteen duidelijk op de homepage. Wilde minder beweging op de site.
+
+### 3. Man, 29 jaar  
+- **Taak 1 afgerond:** Ja  
+- **Taak 2 afgerond:** Ja  
+- **Technische issues:** Hapering op mobiel bij scrollen door de kaarten  
+- **Navigatiecijfer:** 5  
+- **Opmerkingen:** Heel strak en snel. Projecten gevonden via scrollen, maar het was niet direct duidelijk dat dit de cases waren.
+
+### 4. Vrouw, 38 jaar  
+- **Taak 1 afgerond:** Ja  
+- **Taak 2 afgerond:** Ja  
+- **Technische issues:** Hapering op mobiel bij scrollen door de kaarten  
+- **Navigatiecijfer:** 3  
+- **Opmerkingen:** Snapte niet meteen dat de projecten al zichtbaar waren op de homepage. De link werkte goed. Contactformulier was makkelijk.
+
+### 5. Man, 52 jaar  
+- **Taak 1 afgerond:** Ja  
+- **Taak 2 afgerond:** Ja  
+- **Technische issues:** Hapering op mobiel bij scrollen door de kaarten  
+- **Navigatiecijfer:** 4  
+- **Opmerkingen:** Navigatie logisch, maar projecten op de homepage mogen visueel duidelijker als cases naar voren komen.
+
+---
+
+## Gemiddelde navigatiescore
+
+**3,8**
+
+## Technische problemen
+
+- Hapering op mobiel bij scrollen door de kaarten (bij iedereen)
+
+## 3 dingen die misgingen
+
+1. Projecten op de homepage niet direct herkenbaar als portfolio/cases.
+2. Haperende scroll-animaties bij de kaarten op mobiel.
+3. Eén persoon vond er teveel beweging in zitten.
+
+---
+
+## Verbeterpunten
+
+- Duidelijker maken dat de projecten op de homepage de cases zijn, bijvoorbeeld met een titel of call-to-action.
+- Scroll-animaties optimaliseren voor mobiel, vooral bij de kaarten. Dit probleem wat de testpersonen ervaarde komt waarschijnlijk door de "pin" van GSAP bij de kaarten. Dit onderdeel zal ik moeten vervangen.
+- Optie bieden voor minder animatie of beweging@media met (prefers-reduced-motion)
