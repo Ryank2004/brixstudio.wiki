@@ -120,3 +120,64 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 ---
 
 
+# CSS
+
+## Naming Conventions
+
+- Gebruik **kebab-case** voor klassen: `main-header`, `form-input`.
+- Houd namen **beschrijvend** en **contextueel**: `card-title`, niet `title1`.
+
+## 📁 Structuur en Organisatie
+
+- Groepeer CSS op **componentniveau**, volgens *Atomic Design* (atoms, molecules, organisms).
+- Schrijf CSS modulair en **scoped** waar mogelijk (bijv. via `:scope` of CSS Modules).
+
+## Specificity en Selectors
+
+- Vermijd overmatige **specificity** (geen geneste `div > ul > li > a` ketens).
+- Gebruik **BEM**-stijl als je geen scoping gebruikt:
+  - `block__element--modifier`
+
+## Eigenschappen Volgorde
+
+Gebruik een consistente volgorde (bijv. van buiten naar binnen):
+
+```css
+selector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: var(--background);
+  color: var(--text);
+  font-size: 1rem;
+}
+```
+
+## Best Practices
+
+* Gebruik custom properties (--color-primary) voor herbruikbaarheid.
+* Pas mobile-first media queries toe.
+* Gebruik waar nodig :root voor globale variables.
+* Minimaliseer gebruik van !important.
+* Voeg comments toe bij afwijkende of complexe regels:
+```CSS
+/* Fix layout shift caused by scroll bar */
+overflow: overlay;
+```
+
+## Toegankelijkheid
+
+* Zorg voor voldoende contrast.
+* Gebruik ```:focus```-stijlen voor interactie.
+* Gebruik geen ```display: none``` op belangrijke content zonder alternatief.
+
+## Responsive design
+
+* Gebruik ```min-width``` bij media queries voor een mobile-first aanpak
+
+
+
