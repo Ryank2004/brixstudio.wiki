@@ -2,13 +2,6 @@
 
 ---
 
-## The Girl / Boy Scout Rule
-> _"Always leave the codebase cleaner than you found it."_
-
-Kleine verbeteringen (naming, indents, comments, classnames) zijn welkom – ook als ze niet direct met je taak te maken hebben.
-
----
-
 ## README.md Guidelines
 
 Een goede README bevat:
@@ -71,7 +64,14 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 * ```style: ...``` Changes that affect readability but not the working of the code (source formatting, adding tabs or newline) <br>
 * ```test: ...``` Adding missing or correcting existing tests <br>
 
+---
 
+## The Girl / Boy Scout Rule
+> _"Always leave the codebase cleaner than you found it."_
+
+Kleine verbeteringen (naming, indents, comments, classnames) zijn welkom – ook als ze niet direct met je taak te maken hebben.
+
+---
 
 
 # Html
