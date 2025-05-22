@@ -72,9 +72,11 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 * ```test: ...``` Adding missing or correcting existing tests <br>
 
 
+
+
 # Html
 
-### 📁 Bestandstructuur
+### Bestandsstructuur
 
 - Gebruik duidelijke, semantische bestandsnamen.
   - Goed: `about.html`, `contact.html`
@@ -84,7 +86,7 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 
 ---
 
-### 🏷️ Semantisch HTML-gebruik
+### Semantisch HTML-gebruik
 
 - Gebruik altijd semantische elementen zoals `<header>`, `<main>`, `<section>`, `<article>`, `<footer>`.
 - Vermijd onnodige `<div>`-nesten (divitis).
@@ -92,7 +94,7 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 
 ---
 
-### 🔤 Indentatie & structuur
+### Indentatie & structuur
 
 - 1 tab voor indexatie.
 - Nest correct. Elk element binnen een container krijgt een nieuwe indent.
@@ -100,7 +102,7 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 
 ---
 
-### 🎯 Toegankelijkheid (A11Y)
+### Toegankelijkheid (A11Y)
 
 - Voeg altijd `alt` toe aan `<img>`-tags.
 - Gebruik `aria-label`, `aria-hidden`, en `role` wanneer nodig.
@@ -109,7 +111,7 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 
 ---
 
-### 💡 Overig
+### Overig
 
 - Scripts en styles worden onderaan de `<body>` geplaatst of via `defer`.
 - Gebruik `meta` tags voor SEO en social (og:title, description).
