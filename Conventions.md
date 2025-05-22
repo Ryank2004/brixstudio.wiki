@@ -72,4 +72,49 @@ At Brix Studio we use [conventional commits](https://www.conventionalcommits.org
 * ```test: ...``` Adding missing or correcting existing tests <br>
 
 
+# Html
+
+### 📁 Bestandstructuur
+
+- Gebruik duidelijke, semantische bestandsnamen.
+  - Goed: `about.html`, `contact.html`
+  - Slecht: `pagina2.html`, `finalversion_contact.html`
+- Pagina’s staan in een `pages/` of `src/` map, afhankelijk van de setup.
+- Gebruik bij component-gebaseerde projecten mappen als `partials/`, `components/`, of `atoms/`.
+
+---
+
+### 🏷️ Semantisch HTML-gebruik
+
+- Gebruik altijd semantische elementen zoals `<header>`, `<main>`, `<section>`, `<article>`, `<footer>`.
+- Vermijd onnodige `<div>`-nesten (divitis).
+- Gebruik `<button>` i.p.v. `<a>` als het iets triggert (zoals een modal).
+
+---
+
+### 🔤 Indentatie & structuur
+
+- 1 tab voor indexatie.
+- Nest correct. Elk element binnen een container krijgt een nieuwe indent.
+- Sluit alle tags expliciet — ook zelfsluitende zoals `<img />`, `<br />`.
+
+---
+
+### 🎯 Toegankelijkheid (A11Y)
+
+- Voeg altijd `alt` toe aan `<img>`-tags.
+- Gebruik `aria-label`, `aria-hidden`, en `role` wanneer nodig.
+- Zorg voor logische heading-hiërarchie (begin met `<h1>`, geen h4 zonder h3).
+- Labels zijn gekoppeld aan form inputs via `for` en `id`.
+
+---
+
+### 💡 Overig
+
+- Scripts en styles worden onderaan de `<body>` geplaatst of via `defer`.
+- Gebruik `meta` tags voor SEO en social (og:title, description).
+- Voeg een `lang`-attribuut toe aan `<html>`: `<html lang="nl">`
+
+---
+
 
