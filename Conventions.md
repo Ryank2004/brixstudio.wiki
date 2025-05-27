@@ -74,7 +74,7 @@ Kleine verbeteringen (naming, indents, comments, classnames) zijn welkom – ook
 ---
 
 
-# Html
+# HTML
 
 ### Bestandsstructuur
 
@@ -535,7 +535,7 @@ html<!-- Deferred external scripts -->
 ```
 
 ## Error Handling
-###404 Pages
+### 404 Pages
 
 * Custom 404.astro met navigatie opties
 * Structured data voor error pages
