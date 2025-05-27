@@ -135,8 +135,6 @@ Kleine verbeteringen (naming, indents, comments, classnames) zijn welkom – ook
 ## Specificity en Selectors
 
 - Vermijd overmatige **specificity** (geen geneste `div > ul > li > a` ketens).
-- Gebruik **BEM**-stijl als je geen scoping gebruikt:
-  - `block__element--modifier`
 
 ## Eigenschappen Volgorde
 
