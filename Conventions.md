@@ -334,8 +334,7 @@ src/
 ## Component Conventions
 
 ### File Naming
-- **PascalCase** voor component bestanden: `Hero.astro`, `ContactButton.astro`
-- **camelCase** voor utility bestanden: `smooth-scroll.js`, `api-client.js`
+- **camelCase** voor component bestanden: `hero.astro`, `contactButton.astro`
 - **kebab-case** voor page routes: `about-us.astro`, `[slug].astro`
 
 ### Component Structure
