@@ -180,4 +180,153 @@ overflow: overlay;
 * Gebruik ```min-width``` bij media queries voor een mobile-first aanpak
 
 
+# JavaScript
 
+## Code Style & Syntax
+
+### ES6+ Features
+
+* Gebruik van const en let in plaats van var
+* Arrow functions voor callback functions en inline functions
+* Template literals voor string interpolatie
+* Destructuring assignment voor object/array properties
+* Async/await voor asynchrone operaties
+
+Voorbeelden:
+```javascript
+javascript// Template literals
+const contentHtml = fields.content ? documentToHtmlString(fields.content) : "";
+
+// Arrow functions
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", function (e) => {
+        // ...
+    });
+});
+
+// Async/await
+export async function getBlogPosts() {
+    const response = await client.getEntries({
+        content_type: 'brixBlog',
+        order: '-fields.publishDate',
+    });
+    return response.items;
+}
+```
+
+## Browser API's & DOM Manipulation
+### Event Listeners
+
+* Gebruik van addEventListener in plaats van inline event handlers
+* DOMContentLoaded event voor initialisatie scripts
+* Modern event handling met destructuring waar mogelijk
+
+Voorbeelden:
+```javascript
+javascriptdocument.addEventListener("DOMContentLoaded", () => {
+    // Initialisatie code
+});
+
+// Moderne fetch API
+const res = await fetch("/api/contact", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+});
+```
+
+## Module System
+### ES6 Imports/Exports
+
+* Named imports voor specifieke functies
+* Default exports voor hoofd-functies
+* Import aliasing waar nodig
+
+Voorbeelden:
+```javascript
+javascript// Named imports
+import { createClient } from 'contentful';
+import { documentToHtmlString } from "@contentful/rich-text-html-renderer";
+
+// Default imports
+import Lenis from 'lenis';
+
+// Alias imports
+import * as math from 'mathjs';
+```
+
+## Animation & Libraries
+### GSAP Integration
+
+* Gebruik van is:inline scripts voor directe DOM toegang
+* Plugin registratie met gsap.registerPlugin()
+* Chaining van animaties met timelines
+* ScrollTrigger integratie voor scroll-based animaties
+
+Voorbeelden:
+```javascript
+javascriptgsap.registerPlugin(ScrollTrigger);
+
+gsap.from(".blog h1", {
+    y: -50,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out",
+});
+```
+
+## Naming Conventions
+### Variables & Functions
+
+* camelCase voor variabelen en functies
+* SCREAMING_SNAKE_CASE voor constanten
+* Descriptive namen die de functie duidelijk maken
+
+Voorbeelden:
+```javascript
+javascriptconst pageTitle = `${project.name} | Projecten | Brix Studio`;
+const isMobile = window.innerWidth < 768;
+const EMAIL_USER = import.meta.env.EMAIL_USER;
+```
+
+## Performance Optimizations
+### Conditional Loading
+
+* Feature detection voor browser API's
+* Responsive loading based op device capabilities
+* Lazy loading voor images en content
+
+Voorbeelden:
+```javascript
+javascript// Feature detection
+if ('serviceWorker' in navigator) {
+    // Service worker code
+}
+
+// Conditional smooth scroll voor mobile
+const isMobile = window.innerWidth < 768;
+const lenis = new Lenis({
+    smoothTouch: isMobile ? false : true,
+});
+```
+
+# Astro
+
+## Script Tags
+
+is:inline voor scripts die directe DOM toegang nodig hebben
+Module scripts voor externe dependencies
+Script imports in layouts voor globale functionaliteit
+
+Voorbeelden:
+javascript// Inline script voor directe DOM toegang
+<script is:inline>
+    document.addEventListener("DOMContentLoaded", () => {
+        // Direct DOM manipulation
+    });
+</script>
+
+// Module import
+<script>
+    import "../scripts/smooth-scroll";
+</script>
