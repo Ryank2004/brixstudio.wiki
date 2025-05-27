@@ -312,21 +312,243 @@ const lenis = new Lenis({
 
 # Astro
 
-## Script Tags
+## Project Structure
 
-is:inline voor scripts die directe DOM toegang nodig hebben
-Module scripts voor externe dependencies
-Script imports in layouts voor globale functionaliteit
+### Atomic Design Architecture
+- **Atoms**: Basis UI elementen (`src/components/atoms/`)
+- **Molecules**: Samengestelde componenten (`src/components/molecules/`)
+- **Organisms**: Complexe componenten (`src/components/organisms/`)
+
+### Directory Structure
+```
+src/
+├── components/
+│   ├── atoms/           # Basis UI elementen
+│   ├── molecules/       # Samengestelde componenten
+│   └── organisms/       # Complexe secties
+├── data/                # JSON data bestanden
+├── layouts/             # Page layouts
+├── lib/                 # Utility functies en API clients
+├── pages/               # Route definitiebestanden
+└── scripts/             # JavaScript modules
+```
+
+## Component Conventions
+
+### File Naming
+- **PascalCase** voor component bestanden: `Hero.astro`, `ContactButton.astro`
+- **camelCase** voor utility bestanden: `smooth-scroll.js`, `api-client.js`
+- **kebab-case** voor page routes: `about-us.astro`, `[slug].astro`
+
+### Component Structure
+```astro
+---
+// Frontmatter: imports, props, data fetching
+import Component from "@molecules/Component.astro";
+
+const { prop1, prop2 } = Astro.props;
+---
+
+<!-- HTML template -->
+<section class="component-name">
+    <Component />
+</section>
+
+<!-- Scoped styles -->
+<style>
+    .component-name {
+        /* Component-specific styles */
+    }
+</style>
+
+<!-- Client-side JavaScript -->
+<script is:inline>
+    // Direct DOM manipulation
+</script>
+```
+
+## Data Management
+### Static Data
+
+* JSON files in src/data/ directory
+* Imported directly in components
+* Used for configuration, static content, and simple datasets
 
 Voorbeelden:
-javascript// Inline script voor directe DOM toegang
+```astro
+javascript// In component
+import config from "@data/config.json";
+import menuItems from "@data/navigation.json";
+```
+
+### External Data
+
+* API clients in src/lib/ directory
+* Async data fetching in page frontmatter
+* Centralized data fetching functions
+
+Voorbeelden:
+```astro
+javascript// lib/api-client.js
+export async function getData() {
+    const response = await fetch('api-endpoint');
+    return response.json();
+}
+
+// In page component
+const data = await getData();
+```
+
+## Routing Conventions
+### Page Structure
+
+* Static routes: Direct .astro files in pages/
+* Dynamic routes: [param].astro syntax voor parameters
+* API routes: .ts files voor server endpoints
+
+### Route Examples
+```
+src/pages/
+├── index.astro              # / (homepage)
+├── contact.astro            # /contact
+├── products.astro           # /products
+├── products/
+│   └── [slug].astro        # /products/[slug]
+├── blog/
+│   └── [slug].astro        # /blog/[slug]
+└── api/
+    └── contact.ts          # /api/contact
+```
+
+### Dynamic Route Implementation
+```astro
+---
+// Static path generation
+export async function getStaticPaths() {
+    const items = await getDataItems();
+    return items.map((item) => ({
+        params: { slug: item.slug },
+        props: { item },
+    }));
+}
+
+const { item } = Astro.props;
+---
+```
+
+## Styling Conventions
+### CSS Organization
+
+* Component-scoped styles in <style> tags
+* Global styles in public/css/global.css
+* CSS Custom Properties voor theming
+* Responsive design met mobile-first approach
+
+### CSS Structure
+```css
+/* Component base styles */
+.component {
+    /* Mobile styles (default) */
+}
+
+/* Progressive enhancement */
+@media screen and (min-width: 768px) {
+    .component {
+        /* Tablet styles */
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .component {
+        /* Desktop styles */
+    }
+}
+```
+
+### CSS Variables Usage
+```css
+:root {
+    --primary-color: #1E426D;
+    --secondary-color: #FACC15;
+    --light-color: #ffffff;
+    --dark-color: #292524;
+}
+```
+
+## Layout System
+### Base Layout Pattern
+```astro
+---
+// Layout.astro
+const { title, description, structuredData } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <script type="application/ld+json" set:html={structuredDataString} />
+</head>
+<body>
+    <Navigation />
+    <slot />
+    <Footer />
+</body>
+</html>
+SEO & Structured Data
+Meta Data Pattern
+astroconst pageStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Page Title",
+    "description": "Page description",
+    "url": "https://www.website.com/page",
+    // Additional schema.org properties
+};
+```
+
+## Performance Optimizations
+### Image Handling
+
+* Lazy loading met loading="lazy"
+* Modern formats (WebP, AVIF) waar mogelijk
+* Responsive images met width/height attributes
+
+## Script Loading
+
+* Deferred loading voor external scripts
+* Inline scripts voor critical functionality
+* Module imports voor reusable code
+
+Voorbeelden:
+```astro
+html<!-- Deferred external scripts -->
+<script src="https://cdn.example.com/library.js" defer></script>
+
+<!-- Inline critical scripts -->
 <script is:inline>
     document.addEventListener("DOMContentLoaded", () => {
-        // Direct DOM manipulation
+        // Critical functionality
     });
 </script>
+```
 
-// Module import
-<script>
-    import "../scripts/smooth-scroll";
-</script>
+## Error Handling
+###404 Pages
+
+* Custom 404.astro met navigatie opties
+* Structured data voor error pages
+* User-friendly error messaging
+
+### API Error Handling
+```typescript
+// API routes
+try {
+    // API logic
+    return new Response(JSON.stringify({ success: true }), { status: 200 });
+} catch (err) {
+    console.error(err);
+    return new Response(JSON.stringify({ success: false }), { status: 500 });
+}
+```
