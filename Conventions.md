@@ -42,7 +42,12 @@ Please make sure you follow the following rules:
 
 ## Commits
 
-We embrace a certain way of writing commits, we use conventional commits, optional gitmojis and mandatory referencing of the linked issue. The commit message should be structured as follows: <type>[optional scope]: <description> [optional gitmoji] <issue-number>.
+You should commit when you:
+* Finish a logically complete task (e.g. installing a framework, creating a new component)
+* Reach a point where the code works or is stable
+* Want to document a meaningful step in development
+
+You don’t need to wait until a whole feature is done. Small, clear commits are much better than one big "final" commit.
 
 ### Committing strategy
 
